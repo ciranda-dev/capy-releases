@@ -1,5 +1,7 @@
 # Capy
 
+> Capy's releases up to 1.0.22 stay here. From the next version, the source code and the releases live in [ciranda-dev/capy](https://github.com/ciranda-dev/capy), under the AGPL-3.0.
+
 Peer-to-peer meeting rooms: private calls, notes made on your own device, no accounts and no servers that can read them.
 
 **Download:** https://capy.ciranda.dev/downloads · **Releases:** https://github.com/ciranda-dev/capy-releases/releases · **What's new:** [CHANGELOG.md](CHANGELOG.md)
